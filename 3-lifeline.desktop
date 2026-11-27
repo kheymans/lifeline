@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lifeline
+Comment=Primary / backup internet failover
+Exec=python3 /home/USER/lifeline/lifeline.py
+Icon=/home/USER/lifeline/lifeline_icon_512.png
+Terminal=false
+Categories=Network;
+StartupWMClass=lifeline
